@@ -1,6 +1,6 @@
 # Technical Writing Portfolio
 
-My published articles, documentation samples, and product work.
+Technical writer documenting Salesforce, Snowflake, Databricks, and AI/ML products. Here are my documentation samples and published articles.
 
 ## Documentation samples
 - [SOP: Generating the Weekly Sales Report](sop-samples/weekly-sales-report-sop.md) (fictional sample)
