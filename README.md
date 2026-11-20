@@ -2,6 +2,10 @@
 
 My published articles, documentation samples, and product work.
 
+## Documentation samples
+- [SOP: Generating the Weekly Sales Report](sop-samples/weekly-sales-report-sop.md) (fictional sample)
+- [API Quickstart: Open-Meteo Weather API](api-docs-samples/open-meteo-quickstart.md) (unofficial sample) 
+
 ## Published articles
 - [What Are AI Agents?](https://www.capitalnumbers.com/blog/what-are-ai-agents)
 - [Cloud Transformation Roadmap](https://www.capitalnumbers.com/blog/cloud-transformation-roadmap)
@@ -23,10 +27,6 @@ My published articles, documentation samples, and product work.
 
 ## Product work
 - [Belong & Grow PRD](Belong%20and%20Grow%20PRD%20Final%20Version.pdf)
-
-## Documentation samples
-- [SOP: Generating the Weekly Sales Report](sop-samples/weekly-sales-report-sop.md) (fictional sample)
-- [API Quickstart: Open-Meteo Weather API](api-docs-samples/open-meteo-quickstart.md) (unofficial sample) 
 
 ## Certifications
 - XML for Beginners
