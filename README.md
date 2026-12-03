@@ -1,6 +1,16 @@
-# Technical Writing Portfolio
+# Content and Technical Writing Portfolio
 
-Technical writer documenting Salesforce, Snowflake, Databricks, and AI/ML products. Here are my documentation samples and published articles.
+Content and technical writer working across B2B technology: Salesforce, Snowflake, Databricks, and AI/ML products. Below are my content marketing work, documentation samples, and published articles.
+
+## Content marketing
+
+Scripts for 13 YouTube videos covering Salesforce and Snowflake solutions, client testimonials and leadership communication. I also worked with the graphics team and directed them.
+
+### Video scripts (Kasmo)
+- [Prescinto Snowflake migration success story](https://www.youtube.com/watch?v=yVCT7pToc7o)
+- [From the Leaders Desk](https://www.youtube.com/watch?v=mQEaW3pfe1Y)
+- [Agentforce for field service in manufacturing](https://www.youtube.com/watch?v=BQt7Yl_QZOY)
+- [AI Accelerators: OLAF and Nimble Search](https://www.youtube.com/watch?v=y0qcRqH4Wtc)
 
 ## Documentation samples
 - [SOP: Generating the Weekly Sales Report](sop-samples/weekly-sales-report-sop.md) (fictional sample)
