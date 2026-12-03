@@ -1,6 +1,6 @@
-# Content and Technical Writing Portfolio
+# Riya Dutta | Portfolio
 
-Content and technical writer working across B2B technology: Salesforce, Snowflake, Databricks, and AI/ML products. Below are my content marketing work, documentation samples, and published articles.
+Senior content writer working across B2B technology: Salesforce, Snowflake, Databricks, and AI/ML products. Below is my work across content marketing, technical documentation, and product.
 
 ## Content marketing
 
