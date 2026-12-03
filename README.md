@@ -4,7 +4,7 @@ Content and technical writer working across B2B technology: Salesforce, Snowflak
 
 ## Content marketing
 
-Scripts for 13 YouTube videos covering Salesforce and Snowflake solutions, client testimonials and leadership communication. I also worked with the graphics team and directed them.
+Scripts for YouTube videos covering Salesforce and Snowflake solutions, client testimonials and leadership communication. I also worked with the graphics team and directed them.
 
 ### Video scripts (Kasmo)
 - [Prescinto Snowflake migration success story](https://www.youtube.com/watch?v=yVCT7pToc7o)
