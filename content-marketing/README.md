@@ -18,6 +18,12 @@ Scripts for YouTube videos on Salesforce and Snowflake solutions, client testimo
 | Premier Energies client testimonial | Client testimonial | Oct 2025 | Script (published after I left) | [Watch](https://www.youtube.com/watch?v=Et7-kWcRl_M&t=1s) |
 | How Agentforce transforms field service in manufacturing | Product explainer | Dec 2025 | Script (published after I left) | [Watch](https://www.youtube.com/watch?v=BQt7Yl_QZOY&t=3s) |
 
+## Press and announcements
+
+| Piece | Type | Published | Link |
+|---|---|---|---|
+| Kasmo Partners with Snowflake to Support the Launch of Snowflake Openflow | Press release (PR Newswire) | June 2025 | [Read](https://www.prnewswire.com/news-releases/kasmo-partners-with-snowflake-to-support-the-launch-of-snowflake-openflow-powering-data-integration-for-the-ai-era-302473304.html) |
+
 ## Sample work (concept, not live campaigns)
 
 - [12-week content calendar](sample-content-calendar.md)
