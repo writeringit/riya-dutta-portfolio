@@ -15,7 +15,6 @@
 |---|---|
 | Events is the first screen | Shows the activity-first idea immediately |
 | Video bio is optional | Authenticity without pressure |
-| Pip removed from SOS | Nothing should distract in an emergency |
 | Friend visibility off by default | The member chooses what friends see |
 
 ## Trade-offs I'm still weighing
