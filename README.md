@@ -2,6 +2,9 @@
 
 Senior content writer working across B2B technology: Salesforce, Snowflake, Databricks, and AI/ML products. Below is my work across content marketing, technical documentation, and product.
 
+## Product case study
+[Amor: fitness-forward dating app, from idea to working prototype](amor/README.md) | [Live demo](https://writeringit.github.io/riya-dutta-portfolio/amor/demo/)
+
 ## Content marketing
 
 Scripts for YouTube videos covering Salesforce and Snowflake solutions, client testimonials and leadership communication. I also worked with the graphics team and directed them.
