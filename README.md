@@ -4,6 +4,15 @@
 
 I'm a B2B tech content marketer with 3+ years of experience across Salesforce, Snowflake, Databricks and AI/ML products. My work covers website messaging, paid-ad landing pages, case studies and launch PR, backed by hands-on product work including PRDs, positioning and competitive analysis.
 
+[LinkedIn](https://www.linkedin.com/in/riya-dutta-48a38b183/) · [Email](mailto:duttariya85@gmail.com)
+
+## Selected results
+- **Website rebrand (+15% leads):** Audited 44+ service pages and refined buyer-facing messaging at Capital Numbers.
+- **Audience growth (+21%):** Built a multi-region content strategy across Germany, the US, the UK and Ireland at Kasmo.
+- **Partnership launch PR:** Wrote the Snowflake Openflow press release (PR Newswire, June 2025), sourcing quotes directly from the CEO.
+- **Demand gen & enablement:** Created Google Ads copy and landing pages for CTOs/CXOs across NA, APAC and the UK, plus ~25 case studies and product documentation for Alloy (Databricks accelerator).
+
+
 ## Product case study
 [Amor: fitness-forward dating app, from idea to working prototype](amor/README.md) | [Live demo](https://writeringit.github.io/riya-dutta-portfolio/amor/demo/)
 
