@@ -4,8 +4,8 @@ I reviewed each version, wrote down what was wrong (including handwritten notes)
 
 | Stage | What changed |
 |---|---|
-| V3 (28 Dec) | New brand and welcome screen, Pip introduced, three bio formats, Events made the home screen, calendar and SOS guidance |
-| 29 Dec | ID check added before selfie, three-blink check, bio options on one screen, Pip removed from SOS, repetitive pop-ups removed, booking and calendar glitches fixed |
+| V1, V2 & V3 (28 Dec) | New brand and welcome screen, Pip introduced, three bio formats, Events made the home screen, calendar and SOS guidance |
+| V4 (29 Dec) | ID check added before selfie, three-blink check, bio-options on one screen, Pip removed from SOS, repetitive pop-ups removed, booking and calendar glitches fixed |
 | V5 (current) | Before changing the demo further, I want to study the product more and get feedback from product managers, marketers and design experts. |
 
 ## How I used AI
