@@ -1,6 +1,8 @@
-# Riya Dutta | Portfolio
+# Riya Dutta
 
-Senior content writer working across B2B technology: Salesforce, Snowflake, Databricks, and AI/ML products. Below is my work across content marketing, technical documentation, and product.
+**I turn complex B2B technology into messaging that buyers understand.**
+
+I'm a B2B tech content marketer with 3+ years of experience across Salesforce, Snowflake, Databricks and AI/ML products. My work covers website messaging, paid-ad landing pages, case studies and launch PR, backed by hands-on product work including PRDs, positioning and competitive analysis.
 
 ## Product case study
 [Amor: fitness-forward dating app, from idea to working prototype](amor/README.md) | [Live demo](https://writeringit.github.io/riya-dutta-portfolio/amor/demo/)
