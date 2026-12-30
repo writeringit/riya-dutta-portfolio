@@ -1,7 +1,7 @@
 # How I approached Amor
 
 ## The idea
-> [Riya: 3 to 4 lines on what made you think of Amor]
+> I often heard from people who felt lonely or unmotivated, or wanted company, whether in a new city or their own. Some wanted to go for walks, but their friends had moved away or they didn't know anyone. They saw marathons and clubs, but often weren't sure it was safe to join. I wanted an app that would address these problems.
 
 ## Principles I set
 - **Activity first.** A walk or a game gives people something to talk about.
