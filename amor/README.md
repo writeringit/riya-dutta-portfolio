@@ -2,7 +2,7 @@
 
 A fitness-forward dating and friendship app concept, where people connect through walks, runs, yoga and games rather than swiping alone. I took it from idea to PRD to a working interactive prototype.
 
-**Live demo:** [add your GitHub Pages link here]
+**Live demo:** https://writeringit.github.io/riya-dutta-portfolio/amor/demo/
 
 > This is a prototype with fictional profiles. Verification, payments, messaging and SOS are simulated.
 
